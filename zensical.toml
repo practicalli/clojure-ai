@@ -22,7 +22,7 @@ site_url = "https://practical.li/clojure-ai"
 repo_url = "https://github.com/practicalli/clojure-ai"
 
 # Define name of repository (default: uses provider name, e.g. GitHub)
-repo_name = "practicalli/journal"
+repo_name = "practicalli/clojure-ai"
 
 # Copyright notice in page footer (can contain an HTML)
 copyright = """
