@@ -255,7 +255,7 @@ toggle.icon = "lucide/sun"
 toggle.name = "Switch to System Preference"
 
 [project.theme.icon]
-logo = "assets/images/practicalli-logo.png"
+logo = "lucide/book-open-text"
 repo = "fontawesome/brands/github"
 
 # ----------------------------------------------------------------------------
