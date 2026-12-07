@@ -1,58 +1,45 @@
-# ============================================================================
-#
-# The configuration produced by default is meant to highlight the features
-# that Zensical provides and to serve as a starting point for your own
-# projects.
-#
-# ============================================================================
+# ----------------------------------------------------------------------------
+# Practicalli Configuration for Zensical Static Site Generator
+# ----------------------------------------------------------------------------
 
+# ----------------------------------------------------------------------------
 [project]
 
-# The site_name is shown in the page header and the browser window title
-#
-# Read more: https://zensical.org/docs/setup/basics/#site_name
-site_name = "Practicalli Clojure AI Tools"
+# Shown in the page header and browser window title
+site_name = "Practicalli Clojure AI"
 
-# The site_description is included in the HTML head and should contain a
-# meaningful description of the site content for use by search engines.
-#
-# Read more: https://zensical.org/docs/setup/basics/#site_description
-site_description = "Practical guide to using AI tools to support Clojure development"
+# Included in the HTML head and should contain a meaningful description
+# of the site for indexing by search engines.
+site_description = "Practical guide to using AI to support software engineers build systems and applications with Clojure"
 
-# The site_author attribute. This is used in the HTML head element.
-#
-# Read more: https://zensical.org/docs/setup/basics/#site_author
-site_author = "Johnny Rocket"
+# Used in the HTML head element.
+site_author = "Practicalli Johnny"
 
-# The site_url is the canonical URL for your site. When building online
-# documentation you should set this.
-# Read more: https://zensical.org/docs/setup/basics/#site_url
-site_url = "https://practical.li/clojure-ai-tools"
+# Canonical URL for the site
+site_url = "https://practical.li/clojure-ai"
 
-# The copyright notice appears in the page footer and can contain an HTML
-# fragment.
-#
-# Read more: https://zensical.org/docs/setup/basics/#copyright
+# Set to include Repository section in site header
+repo_url = "https://github.com/practicalli/clojure-ai"
+
+# Define name of repository (default: uses provider name, e.g. GitHub)
+repo_name = "practicalli/journal"
+
+# Copyright notice in page footer (can contain an HTML)
 copyright = """
 Copyright &copy; 2026 Practicalli
 """
 
-# Zensical supports both implicit navigation and explicitly defined navigation.
-# If you decide not to define a navigation here then Zensical will simply
-# derive the navigation structure from the directory structure of your
-# "docs_dir". The definition below demonstrates how a navigation structure
-# can be defined using TOML syntax.
-#
-# Read more: https://zensical.org/docs/setup/navigation/
-
+# Explicitly defined navigation (comment for Implicit navigation)
 nav = [
   { "Introduction" = [
     "index.md",
     { "Clojure Setup" = "clojure-setup.md" },
     { "Clojure REPL Workflow" = "introduction/clojure-repl-workflow.md" },
+    { "AI Tool Workflow" = "introduction/ai-tool-concepts.md" },
+    { "AI Tool Concepts" = "introduction/ai-tool-concepts.md" },
     { "Clojure Concepts" = "introduction/clojure-concepts.md" },
     { "Contributing" = "https://practical.li/contributing/"},
-    { "Zensical Tips" = "https://practical.li/writing-tips-zensical/"},
+    { "Zensical Tips" = "https://practical.li/zensical-tips/"},
   ]},
 
   { "Install" =  "install/index.md" },
@@ -76,88 +63,60 @@ nav = [
   { "Reference" = [
     "reference/index.md",
   ]},
-
-  { "Zensical Tips" = "https://practical.li/zensical-tips/" },
 ]
 
 
 # Add custom CSS styling to customize the Zensical theme
 # The path is relative to the "docs_dir".
 extra_css = ["assets/stylesheets/practicalli.css"]
+
+# Add custom JavaScript to customize site behavior
+# The path is relative to the "docs_dir".
 #extra_javascript = ["assets/javascript/extra.js"]
 
 # ----------------------------------------------------------------------------
-# Section for configuring theme options
+# Theme options
 # ----------------------------------------------------------------------------
 [project.theme]
-# https://jonathan343.github.io/catppuccin-zensical/
-name = "catppuccin"
-
-# change this to "classic" to use the traditional Material for MkDocs look.
+# Use the traditional Material for MkDocs look.
 # variant = "classic"
 
-# Zensical allows you to override specific blocks, partials, or whole
-# templates as well as to define your own templates. To do this, uncomment
-# the custom_dir setting below and set it to a directory in which you
-# keep your template overrides.
-#
-# Read more:
+# Override specific blocks, partials, or whole templates.
 # - https://zensical.org/docs/customization/#extending-the-theme
-#
 #custom_dir = "overrides"
 
-# With the "favicon" option you can set your own image to use as the icon
-# browsers will use in the browser title bar or tab bar. The path provided
-# must be relative to the "docs_dir".
-#
-# Read more:
-# - https://zensical.org/docs/setup/logo-and-icons/#favicon
-# - https://developer.mozilla.org/en-US/docs/Glossary/Favicon
-#
+# Set image to use as the icon browsers use in their title bar or tab bar.
+# The path is relative to the "docs_dir".
 favicon = "assets/images/practicalli-logo.png"
 
-# Zensical supports more than 60 different languages. This means that the
-# labels and tooltips that Zensical's templates produce are translated.
-# The "language" option allows you to set the language used. This language
-# is also indicated in the HTML head element to help with accessibility
-# and guide search engines and translation tools.
-#
-# The default language is "en" (English). It is possible to create
-# sites with multiple languages and configure a language selector. See
-# the documentation for details.
-#
-# Read more:
-# - https://zensical.org/docs/setup/language/
-#
+# Zensical supports multiple language sites and a language selector
+# The default language is "en" (English). 
 language = "en"
 
-# Zensical provides a number of feature toggles that change the behavior
-# of the documentation site.
+# Zensical feature toggles to change the behavior of the documentation site.
 features = [
-    # Zensical includes an announcement bar. This feature allows users to
-    # dismiss it when they have read the announcement.
-    # https://zensical.org/docs/setup/header/#announcement-bar
+    # User can dismiss the announcement bar in header
     "announce.dismiss",
 
     # If you have a repository configured and turn on this feature, Zensical
     # will generate an edit button for the page. This works for common
     # repository hosting services.
     # https://zensical.org/docs/setup/repository/#content-actions
-    #"content.action.edit",
+    "content.action.edit",
 
     # If you have a repository configured and turn on this feature, Zensical
     # will generate a button that allows the user to view the Markdown
     # code for the current page.
     # https://zensical.org/docs/setup/repository/#content-actions
-    #"content.action.view",
+    "content.action.view",
 
-    # Code annotations allow you to add an icon with a tooltip to your
+    # Code annotations adds an icon with a tooltip to your
     # code blocks to provide explanations at crucial points.
     # https://zensical.org/docs/authoring/code-blocks/#code-annotations
     "content.code.annotate",
 
-    # This feature turns on a button in code blocks that allow users to
-    # copy the content to their clipboard without first selecting it.
+    # Add a button in code blocks that allow users to copy the content
+    # to their clipboard without first selecting it.
     # https://zensical.org/docs/authoring/code-blocks/#code-copy-button
     "content.code.copy",
 
@@ -231,7 +190,7 @@ features = [
     # When sections are enabled, top-level sections are rendered as groups in
     # the sidebar for viewports above 1220px, but remain as-is on mobile.
     # https://zensical.org/docs/setup/navigation/#navigation-sections
-    "navigation.sections",
+    # "navigation.sections",
 
     # When tabs are enabled, top-level sections are rendered in a menu layer
     # below the header for viewports above 1220px, but remain as-is on mobile.
@@ -271,97 +230,43 @@ features = [
 ]
 
 # ----------------------------------------------------------------------------
-# You can configure your own logo to be shown in the header using the "logo"
-# option in the "theme" subsection. The logo must be a relative path to a file
-# in your "docs_dir", e.g., to use `docs/assets/logo.png` you would set:
-# ----------------------------------------------------------------------------
-# logo = "assets/clojure-logo.png"
-
-# ----------------------------------------------------------------------------
-# If you don't have a dedicated project logo, you can use a built-in icon from
-# the icon sets shipped in Zensical. Please note that the setting lives in a
-# different subsection, and that the above take precedence over the icon.
-#
-# Read more:
-# - https://zensical.org/docs/setup/logo-and-icons
-# - https://github.com/zensical/ui/tree/master/dist/.icons
-# ----------------------------------------------------------------------------
-
-# ----------------------------------------------------------------------------
-# This site cycles through all four Catppuccin flavors so visitors can see
-# every palette in action. The toggle in the header advances:
-# Mocha -> Macchiato -> Frappé -> Latte -> Mocha.
-#
-# Read more:
-# - https://zensical.org/docs/setup/colors/
-# ----------------------------------------------------------------------------
+# Light and dark palette from the Catppuccin theme
 [[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to dark mode"
+
+# Palette toggle for dark mode
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
 scheme = "catppuccin-mocha"
 primary = "custom"
 accent = "custom"
 toggle.icon = "lucide/moon"
-toggle.name = "Switch to Macchiato"
-
-[[project.theme.palette]]
-scheme = "catppuccin-macchiato"
-primary = "custom"
-accent = "custom"
-toggle.icon = "lucide/cloud-moon"
-toggle.name = "Switch to Frappé"
-
-[[project.theme.palette]]
-scheme = "catppuccin-frappe"
-primary = "custom"
-accent = "custom"
-toggle.icon = "lucide/cloud-sun"
 toggle.name = "Switch to Latte"
 
+# Palette toggle for light mode
 [[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
 scheme = "catppuccin-latte"
 primary = "custom"
 accent = "custom"
 toggle.icon = "lucide/sun"
-toggle.name = "Switch to Mocha"
+toggle.name = "Switch to System Preference"
 
 [project.theme.icon]
-logo = "lucide/bike"
-repo = "lucide/bike"
+logo = "assets/clojure-logo.png"
+repo = "fontawesome/brands/github"
 
 # ----------------------------------------------------------------------------
-# In the "font" subsection you can configure the fonts used. By default, fonts
-# are loaded from Google Fonts, giving you a wide range of choices from a set
-# of suitably licensed fonts. There are options for a normal text font and for
-# a monospaced font used in code blocks.
-# ----------------------------------------------------------------------------
+# Font Family to use when generating the website
+# Fonts are loaded from Google Fonts by default
 [project.theme.font]
 text = "Ubuntu"
 code = "Ubuntu Mono"
 
-# ----------------------------------------------------------------------------
-# In the "palette" subsection you can configure options for the color scheme.
-# You can configure different color schemes, e.g., to turn on dark mode,
-# that the user can switch between. Each color scheme can be further
-# customized.
-#
-# Read more:
-# - https://zensical.org/docs/setup/colors/
-# ----------------------------------------------------------------------------
-
+# Custom Admonition icons
 [project.theme.icon.admonition]
-
-# note = "octicons/tag-16"
-# abstract = "octicons/checklist-16"
-# info = "octicons/info-16"
-# tip = "octicons/squirrel-16"
-# success = "octicons/check-16"
-# question = "octicons/question-16"
-# warning = "octicons/alert-16"
-# failure = "octicons/x-circle-16"
-# danger = "octicons/zap-16"
-# bug = "octicons/bug-16"
-# example = "octicons/beaker-16"
-# quote = "octicons/quote-16"
-
 note = "fontawesome/solid/pencil"
 abstract = "fontawesome/solid/book"
 info = "fontawesome/solid/circle-info"
@@ -374,20 +279,31 @@ danger = "fontawesome/solid/skull"
 bug = "fontawesome/solid/robot"
 example = "fontawesome/solid/flask"
 quote = "fontawesome/solid/quote-left"
-# exercise = "fontawesome/solid/pencil"
+
 
 # ----------------------------------------------------------------------------
-# The "extra" section contains miscellaneous settings.
-# ----------------------------------------------------------------------------
+# Social Icons and links in footer of website
 [[project.extra.social]]
 icon = "fontawesome/brands/github"
-link = "https://github.com/practicalli/cycling"
+link = "https://github.com/practicalli/clojure-ai"
 [[project.extra.social]]
-icon = "fontawesome/brands/strava"
-link = "https://www.strava.com/athletes/31595960"
+icon = "material/web"
+link = "https://practical.li/"
 [[project.extra.social]]
-icon = "lucide/bike"
-link = "https://ridewithgps.com/users/1730364"
+icon = "fontawesome/brands/linkedin"
+link = "https://www.linkedin.com/in/jr0cket/"
+[[project.extra.social]]
+icon = "fontawesome/brands/slack"
+link = "https://clojurians.slack.com/messages/practicalli"
+[[project.extra.social]]
+icon = "fontawesome/brands/mastodon"
+link = "https://mastodon.social/@practicalli_johnny"
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/practicalli"
+[[project.extra.social]]
+icon = "fontawesome/brands/docker"
+link = "https://hub.docker.com/u/practicalli"
 # ----------------------------------------------------------------------------
 
 # ----------------------------------------------------------------------------
@@ -397,62 +313,15 @@ link = "https://ridewithgps.com/users/1730364"
 # ----------------------------------------------------------------------------
 
 # ----------------------------------------------------------------------------
-# Analytics
+# Enable tags on pages
+# Include one or more `tags:` in the frontmatter of a page
+[project.plugins.tags]
+
+# ----------------------------------------------------------------------------
+
+# ----------------------------------------------------------------------------
+# Website Analytics Tracking
 [project.extra.analytics]
 provider = "google"
 property = "G-Q920HX310C"
 # ----------------------------------------------------------------------------
-
-# Admonitions - Callout boxes
-# [project.markdown_extensions.admonition]
-# [project.markdown_extensions.pymdownx.details]
-# [project.markdown_extensions.pymdownx.superfences]
-
-# Grids - https://zensical.org/docs/authoring/grids/
-# [project.markdown_extensions.attr_list]
-# [project.markdown_extensions.md_in_html]
-
-# Formatting - https://zensical.org/docs/authoring/formatting/
-# [project.markdown_extensions.pymdownx.caret]
-# [project.markdown_extensions.pymdownx.keys]
-# [project.markdown_extensions.pymdownx.mark]
-# [project.markdown_extensions.pymdownx.tilde]
-
-
-# Default extensions
-
-# [project.markdown_extensions.abbr]
-# [project.markdown_extensions.admonition]
-# [project.markdown_extensions.attr_list]
-# [project.markdown_extensions.def_list]
-# [project.markdown_extensions.footnotes]
-# [project.markdown_extensions.md_in_html]
-# [project.markdown_extensions.toc]
-# permalink = true
-# [project.markdown_extensions.pymdownx.arithmatex]
-# generic = true
-# [project.markdown_extensions.pymdownx.betterem]
-# [project.markdown_extensions.pymdownx.caret]
-# [project.markdown_extensions.pymdownx.details]
-# [project.markdown_extensions.pymdownx.emoji]
-# emoji_generator = "zensical.extensions.emoji.to_svg"
-# emoji_index = "zensical.extensions.emoji.twemoji"
-# [project.markdown_extensions.pymdownx.highlight]
-# anchor_linenums = true
-# line_spans = "__span"
-# pygments_lang_class = true
-# [project.markdown_extensions.pymdownx.inlinehilite]
-# [project.markdown_extensions.pymdownx.keys]
-# [project.markdown_extensions.pymdownx.magiclink]
-# [project.markdown_extensions.pymdownx.mark]
-# [project.markdown_extensions.pymdownx.smartsymbols]
-# [project.markdown_extensions.pymdownx.superfences]
-# custom_fences = [
-#   { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" }
-# ]
-# [project.markdown_extensions.pymdownx.tabbed]
-# alternate_style = true
-# combine_header_slug = true
-# [project.markdown_extensions.pymdownx.tasklist]
-# custom_checkbox = true
-# [project.markdown_extensions.pymdownx.tilde]
