@@ -1,5 +1,7 @@
 # Practicalli Clojure AI
 
+!!! WARNING "At the concept stage and forming structure by the end of 2026. Not intended to be read yet."
+
 A hands-on guide to using  to support software engineering teams with Clojure.
 
 A practical guide to using Artificial Intelligence services to support software engineering teams build with the Clojure programming language and libraries.
