@@ -255,7 +255,7 @@ toggle.icon = "lucide/sun"
 toggle.name = "Switch to System Preference"
 
 [project.theme.icon]
-logo = "assets/clojure-logo.png"
+logo = "assets/images/practicalli-logo.png"
 repo = "fontawesome/brands/github"
 
 # ----------------------------------------------------------------------------
