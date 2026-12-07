@@ -81,22 +81,9 @@ nav = [
 ]
 
 
-# With the "extra_css" option you can add your own CSS styling to customize
-# your Zensical project according to your needs. You can add any number of
-# CSS files.
-#
-# The path provided should be relative to the "docs_dir".
-#
-# Read more: https://zensical.org/docs/customization/#additional-css
-#
-#extra_css = ["assets/stylesheets/extra.css"]
-
-# With the `extra_javascript` option you can add your own JavaScript to your
-# project to customize the behavior according to your needs.
-#
-# The path provided should be relative to the "docs_dir".
-#
-# Read more: https://zensical.org/docs/customization/#additional-javascript
+# Add custom CSS styling to customize the Zensical theme
+# The path is relative to the "docs_dir".
+extra_css = ["assets/stylesheets/practicalli.css"]
 #extra_javascript = ["assets/javascript/extra.js"]
 
 # ----------------------------------------------------------------------------
