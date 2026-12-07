@@ -1,20 +1,75 @@
-# Practicalli Clojure AI Tools
+# Practicalli Clojure AI
 
-A hands-on guide to using using Artificial Intelligence tools that support software engineering with Clojure
+A hands-on guide to using  to support software engineering teams with Clojure.
 
-!!! WARNING "AI services require a financial subscription to access the latest Large Language Models and to remove strict limits on tokens (the number of words that can be used to ask the AI questions)"
+A practical guide to using Artificial Intelligence services to support software engineering teams build with the Clojure programming language and libraries.
+
+The guide aims to make individuals and teams be productive, helping them navigate the complexity (agony) of choices to create workflows that work for them.
+
+Identifying where 'AI' can add the most value, as well as being cautious not to take away the motivation and creativity of software engineering teams.
+
+
+### Problem space
+
+With so much hype and hyper commercialisation of 'AI' it is challenging to find the value in all the noise. It is still a gold rush out there (just with DevOps, Cloud Computing and the Internet itself in their early days).
+
+Many months could be invested to understand what 'AI' services and related tools are useful for Clojure development. Time that instead could have been spend on Clojure adoption and growth.
+
+Experimentation is important with 'AI' for software engineering, as it is a wide and disparate problem space. But how to experiment without 'token maxing'.
+
+As with Cloud Computing, costs to individuals and companies can quickly spiral out of control without a clear understanding of how to use 'AI' effectively.
+
+Identifying tasks where 'AI' can deliver significant value over current practices is a huge challenge, especially if you wish to retain the motivation and creativity of the human engineering team.
+
+> The value of 'AI' use is much simpler to understand in specific products which have a far narrower scope.
+
+A suitable language is still evolving around the 'AI' technology, especially one that is relevant to software engineers (not pure marketing, yes, I am looking at you 'vibe coding').
+
+A clear, unambiguous and highly descriptive language will help everyone understand how to use aspects of 'AI' and where its valuable.
+
+On top of the technology choices, how do you avoid security issues and infringing software licenses?
+
+How do you know if a company is supporting or detracting from a sustainable environment for human life?
+
+
+### General Description
+
+Starting from the basics of using web-based and terminal prompts, gradually integrating services that proven their value into the development workflow.
+
+Free 'AI' services will be used to remove the barrier to entry for all. Commercial services will only be used if the 'why' and 'where' a financial investment will return a greater value.
+
+Concrete example of where 'AI' is an obvious win (e.g. software archaeology, maintenance, etc.) and where it can be detrimental to the human engineering team (striping away creativity and hammock time). Positioning the use of 'AI' is fundamental to applying it effectively.
+
+The deep technical details of using 'AI' will be balanced with environmental and ethical dimensions.
+
+Understanding the energy and environmental sustainability plans companies behind a service have adopted and care about ensures your choice has a positive impact. Is a company or its partners actively degrading the human environment (power, land, water, etc.) or contributing in a positive manner.
+
+Understanding how to ensure the use of 'AI' ethically, avoiding breach of copyright and software licenses.
+
+
+
+
+
+
+
+
+
+
+
+
+!!! WARNING "Many AI services require a financial subscription to access the latest Large Language Models and to remove strict limits on tokens (the number of words that can be used to ask the AI questions)"
 
 !!! WARNING "Integrating AI into your Clojure workflow has a considerable learning curve and time to value"
 
 !!! WARNING "AI tools and services will take time to mature and become easier to setup and use"
-
-
 
 !!! QUOTE - "John Stevenson, Practical.li"
     Future engineering teams will use highly effective Artificial Intelligence tools to make software development more effecive and rewarding. How much of that future has already arrived?
 
 [:fontawesome-solid-book-open: Why Clojure - Concepts of the Clojure Language](introduction/concepts/index.md){.md-button}
 
+!!! QUOTE - "John Stevenson, Practical.li"
+    Clojure - an elegant language for a more civilised development experience
 
 [Awesome Clojure LLM](https://github.com/iwillig/awesome-clojure-llm){target=_blank}
 
@@ -68,7 +123,7 @@ Use the search box to quickly find a specific topic
 
 All sponsorship funds are used to support the continued development of [:fontawesome-solid-book-open: Practicalli series of books and videos](https://practical.li/){target=_blank}, although most work is done at personal cost and time.
 
-Thanks to [:globe_with_meridians: Cognitect](https://www.cognitect.com/){target=_blank}, [:globe_with_meridians: Nubank](https://nubank.com.br/){target=_blank} and a wide range of other [:fontawesome-brands-github: sponsors](https://github.com/sponsors/practicalli-johnny#sponsors){target=_blank} from the Clojure community for your continued support
+Thanks to the official Clojure team, [:globe_with_meridians: Nubank](https://nubank.com.br/){target=_blank} and a wide range of other [sponsors from the community](https://github.com/sponsors/practicalli-johnny#sponsors){target=_blank} for there continued support
 
 
 ## Creative commons license
