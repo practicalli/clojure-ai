@@ -1,4 +1,4 @@
-# Install Clojure CLI
+# Setup Clojure
 
 ![Clojure CLI Logo](https://raw.githubusercontent.com/practicalli/graphic-design/live/logos/practicalli-clojure-cli-logo.png){align=right loading=lazy style="height:150px;width:150px"}
 

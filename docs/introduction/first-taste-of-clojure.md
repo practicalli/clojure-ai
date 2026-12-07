@@ -2,16 +2,19 @@
 
 The basic Clojure syntax and a few common functions you should probably learn first.
 
-The examples are editable (using an embedded REPL) so feel free to experiment and watch as the return value changes as you change the code.  Reload the page if you want to reset all the code back to the starting point.
+The examples are editable (using an embedded REPL) so feel free to experiment and watch as the return value changes as you change the code.
 
 [Install Clojure](/clojure-cli/install/) on your computer if you want to experiment even further.
 
 !!! HINT "Want to go deeper already?"
-    Watch [the Clojure language video series by Brian Will](https://www.youtube.com/playlist?list=PLAC43CFB134E85266) for a detailed introduction to key parts of the language.  Or discover Clojure core functions by completing challenges on [4Clojure.org](https://4clojure.oxal.org/) and then [watching how Practicalli solved them](https://www.youtube.com/playlist?list=PLpr9V-R8ZxiDB_KGrbliCsCUrmcBvdW16).
+    Watch [the Clojure language video series by Brian Will](https://www.youtube.com/playlist?list=PLAC43CFB134E85266) for a detailed introduction to key parts of the language.
+
+    Or discover Clojure core functions by completing challenges on [4Clojure.org](https://4clojure.oxal.org/) and [watching how Practicalli solved them](https://www.youtube.com/playlist?list=PLpr9V-R8ZxiDB_KGrbliCsCUrmcBvdW16).
+
 
 ## Calling functions
 
-The first element in a list, `()`, is a call to a function.  Any other elements are passed to the function as arguments. The examples show how to call functions with multiple arguments.
+The first element in a list, `()`, is a call to a function. Any other elements are passed to the function as arguments. The examples show how to call functions with multiple arguments.
 
 ```clojure
 (+ 1 2)
@@ -68,7 +71,7 @@ A vector, `[]`, used for simple collections of values.  An indexed data structur
 [0 "indexed" :array (* 2 2) "random-access" 4 :data]
 ```
 
-A map, `{}`, use for descriptive data collections.  An associative data structure for value lookup by unique keys (also known as a dictionary).
+A map, `{}`, use for descriptive data collections. An associative data structure for value lookup by unique keys (also known as a dictionary).
 
 ```clojure
 { :hash-map :associative-collection :pairs {:key "value"} :aka "dictionary"}
@@ -81,7 +84,7 @@ A set, `#{}`, use as a unique set of values. Sets are used to test if a value is
 ```
 
 !!! Hint "Persistent data types"
-    Values are immutable so when a function changes a value a new immutable value is created. When creating new collection values, unchanged values are shared with the original collection.  This [sharing model is called persistent data types]( /data-structures/shared-memory.md) and enables immutable data to be used efficiently.
+    Values are immutable so when a function changes a value a new immutable value is created. When creating new collection values, unchanged values are shared with the original collection.
 
 ## Using data structures
 

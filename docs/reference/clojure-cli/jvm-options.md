@@ -1,4 +1,4 @@
-# Reference: Clojure CLI JVM Options
+# Reference: Java Virtual Machine Options
 
 !!! HINT "`JDK_JAVA_OPTIONS` Environment Variable"
     `JDK_JAVA_OPTIONS` is the official Environment Variable for setting options when calling `java`, `javac` and other Java commands to start running a Java Virtual Machine (Java version 9 onward).
@@ -7,8 +7,6 @@
 
 <!-- TODO: reference: clojure CLI JVM options - common options and there use (e.g. manage heap size, garbage collection, etc.) -->
 
-!!! HINT "Java Virtual Machine configuration and reporting"
-    [Java Virtual Machine section](/reference/jvm/index.md) covers commonly used options, reporting JVM metrics and optimisation of the JVM process.
 
 ## Clojure CLI command line options
 

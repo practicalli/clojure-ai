@@ -62,6 +62,9 @@ nav = [
 
   { "Reference" = [
     "reference/index.md",
+    { "Clojure Setup" = "reference/clojure-setup.md"},
+    { "Clojure CLI" = "reference/clojure-cli/index.md"},
+    { "JVM Options" = "reference/clojure-cli/jvm-options.md"},
   ]},
 ]
 
@@ -90,7 +93,7 @@ extra_css = ["assets/stylesheets/practicalli.css"]
 favicon = "assets/images/practicalli-logo.png"
 
 # Zensical supports multiple language sites and a language selector
-# The default language is "en" (English). 
+# The default language is "en" (English).
 language = "en"
 
 # Zensical feature toggles to change the behavior of the documentation site.

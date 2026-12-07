@@ -14,7 +14,7 @@ Clojure is written with "expressions", a lists of elements inside parentheses, `
 
 An expression is made of one or more forms, a form is a general term for anything that legally evaluates in Clojure, e.g. a number, string function definition, etc.
 
-Clojure evaluates the first element in an expression as a function call.  Additional elements in the expression are passed as value arguments to the called function.
+Clojure evaluates the first element in an expression as a function call. Additional elements in the expression are passed as value arguments to the called function.
 
 !!! EXAMPLE "Function call with value and expression as arguments"
     ```clojure
@@ -80,23 +80,23 @@ The `str` function creates a new string from all the arguments passed
 
 ## Math, Truth & prefix notation
 
-Functions use prefix notation, so you can do math with multiple values very easily
+Functions use prefix notation, so you can do math with multiple values easily
 
 !!! EXAMPLE "Prefix syntax takes multiple arguments"
     ```clojure
     (+ 1 2 3 5 7 9 12) ; => 40
     ```
 
-Math in Clojure is very precise, no need for operator precedence rules (as there are no operators)
+Math in Clojure is precise, no need for operator precedence rules (as there are no operators)
 
-Nesting forms defined a very precise calculation
+Nesting forms defined a precise calculation
 
 !!! EXAMPLE "Parentheses used instead of operator preceedence rules"
     ```clojure
     (* 1 2 (- 24 (* 7 3)))
     ```
 
-`6` is returned as the value.  Nested expressions are typically read inside out.  `(* 7 3)` is `21`, giving `(- 24 21)` expression resulting in `3`.  Finally the expression becomes `(* 1 2 3)`, resulting in a value of `6`
+`6` is returned as the value. Nested expressions are typically read inside out.  `(* 7 3)` is `21`, giving `(- 24 21)` expression resulting in `3`. Finally the expression becomes `(* 1 2 3)`, resulting in a value of `6`
 
 
 Maintain precision for calculations using a Ratio type in Clojure
@@ -584,7 +584,7 @@ Collections in Clojure have their own type too.
 
 ## Java Interop
 
-Java has a large and very useful standard library which is easily accessible from Clojure.  The `java.lang` library is available by default.
+Java has a large and useful standard library which is easily accessible from Clojure.  The `java.lang` library is available by default.
 
 Use import to load a java package
 

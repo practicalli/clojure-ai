@@ -46,16 +46,7 @@ Understanding the energy and environmental sustainability plans companies behind
 
 Understanding how to ensure the use of 'AI' ethically, avoiding breach of copyright and software licenses.
 
-
-
-
-
-
-
-
-
-
-
+---
 
 !!! WARNING "Many AI services require a financial subscription to access the latest Large Language Models and to remove strict limits on tokens (the number of words that can be used to ask the AI questions)"
 
@@ -66,7 +57,7 @@ Understanding how to ensure the use of 'AI' ethically, avoiding breach of copyri
 !!! QUOTE - "John Stevenson, Practical.li"
     Future engineering teams will use highly effective Artificial Intelligence tools to make software development more effecive and rewarding. How much of that future has already arrived?
 
-[:fontawesome-solid-book-open: Why Clojure - Concepts of the Clojure Language](introduction/concepts/index.md){.md-button}
+[:fontawesome-solid-book-open: Why Clojure - Concepts of the Clojure Language](./introduction/clojure-concepts.md){.md-button}
 
 !!! QUOTE - "John Stevenson, Practical.li"
     Clojure - an elegant language for a more civilised development experience
@@ -83,15 +74,15 @@ Adopting AI tools should complement the highly effective feedback from a REPL co
 
 ### Clojure Language
 
-Clojure programming language has a strong dynamic type system and a [:fontawesome-solid-book-open: simple syntax](introduction/clojure-in-15-minutes/) that is a joy to work with.  Immutable values and a pragmatic approach to pure functional programming makes it easier to create simple and highly maintainable systems. A [:fontawesome-solid-book-open: specification library](clojure-spec/) ensures values are of the correct shape, especially valuable when receiving data from outside of Clojure.
+Clojure programming language has a strong dynamic type system and a [:fontawesome-solid-book-open: simple syntax](introduction/clojure-in-15-minutes/) that is a joy to work with.
 
-Clojure has an open source license and a large number of open source libraries and tools.  Simple host interoperability allows a even more libraries to be leveraged.
+Immutable values and a pragmatic approach to pure functional programming makes it easier to create simple and highly maintainable systems. A [:fontawesome-solid-book-open: specification library](clojure-spec/) ensures values are of the correct shape, especially valuable when receiving data from outside of Clojure.
+
+Clojure has an open source license and a large number of open source libraries and tools. Simple host interoperability allows a even more libraries to be leveraged.
 
 !!! QUOTE "Adrian Cockcroft - as Cloud Architect at Netflix"
-    The most productive programmers I know are writing everything in Clojure ... producing ridiculously sophisticated things in a very short time. And that programmer productivity matters.
+    The most productive programmers I know are writing everything in Clojure, producing ridiculously sophisticated things in a short time. And that programmer productivity matters.
 
-[:fontawesome-solid-book-open: Clojure REPL Workflow overview](introduction/repl-workflow.md){.md-button}
-[:fontawesome-solid-book-open: Clojure REPL](/clojure/clojure-cli/repl/){.md-button}
 
 
 ## Practicalli Resources
